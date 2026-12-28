@@ -1,0 +1,28 @@
+rule-based scores {'F': 0.544, 'M': 0.75, 'T': 0.746, 'D': 0.919, 'R': 0.875}
+assigned   contributions [0.255 0.172 0.133 0.138 0.12 ] IEI 0.818 | geometric 0.816 | equal weights 0.818
+rule-based contributions [0.163 0.165 0.134 0.138 0.131] IEI 0.732 | geometric 0.718 | equal weights 0.767
+
+one weight +-25 %, others rescaled
+F assigned 0.814-0.821  rule-based 0.712-0.752
+M assigned 0.815-0.820  rule-based 0.730-0.733
+T assigned 0.814-0.822  rule-based 0.731-0.733
+D assigned 0.813-0.822  rule-based 0.723-0.740
+R assigned 0.817-0.819  rule-based 0.725-0.738
+weights Dirichlet(50w) sd of weights [0.064 0.058 0.054 0.05  0.05 ] assigned (0.805, 0.818, 0.831) rule-based (0.7, 0.732, 0.763)
+weights uniform on simplex sd of weights [0.164 0.164 0.162 0.163 0.163] assigned (0.779, 0.816, 0.863) rule-based (0.671, 0.77, 0.848)
+
+anchors, one at a time (rule-based)
+F reference saving 20 / 35 % [0.798, 0.7]
+R horizon 6 / 24 months [0.713, 0.741]
+D static uncertainty 4.1 % [0.738]
+F Case A saving 6.43 % [0.637]
+all anchors + weights: 5/50/95 % (0.685, 0.744, 0.799) share above 0.818: 0.006
+ rank corr with F score 0.8  weight -0.43
+ rank corr with M score fixed  weight 0.01
+ rank corr with T score 0.0  weight 0.0
+ rank corr with D score 0.05  weight 0.31
+ rank corr with R score 0.19  weight 0.22
+
+consistency checks: fuel +34.0 %, interval -57.2 %, uncertainty ratio 1.98, downtime -75 %
+TCO relative to MAN [0.    0.059 0.218]
+A and B multiplicative 20.7 %

@@ -1,0 +1,3 @@
+{"title":"Data and code for the Integrated Efficiency Index of truck fleets on mountain freight corridors","upload_type":"software","version":"1.0.0","access_right":"open",
+"creators":[{"name":"Odilov, Dostonbek","affiliation":"Tashkent State Transport University","orcid":"0009-0005-7662-325X"},{"name":"Khakimov, Shavkat","affiliation":"Tashkent State Transport University"}],
+"description":"Input values, Python code and output of the index calculation and its robustness analysis.","keywords":["truck fleet","telematics","digital twin","composite index","fuel consumption"]}

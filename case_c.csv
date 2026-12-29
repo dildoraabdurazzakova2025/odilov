@@ -1,0 +1,10 @@
+quantity,unit,MAN TGS 33.480,Shacman X3000,KAMAZ-65201,location in source
+fuel_flat,L/100 km,28.5,32.8,36.4,Table 9
+fuel_mountain_average,L/100 km,38.2,45.3,53.1,Table 9
+purchase,USD,102000,62000,67000,Table 12
+fuel_5_years,USD,152800,181200,212400,Table 12
+oil_products,USD,2950,4350,6900,Table 12
+spare_parts,USD,18000,22000,19500,Table 12
+service_labour,USD,7500,8500,9000,Table 12
+residual_value,USD,38000,18000,16000,Table 12
+distance,km,500000,500000,500000,Table 12

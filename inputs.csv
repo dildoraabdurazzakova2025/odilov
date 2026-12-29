@@ -1,16 +1,18 @@
-key,value,unit,case
-fuel_saving_A,6.43,% of travel fuel cost,A
-U_static,4.1,% (k=2),A
-U_dynamic,8.1,% (k=2),A
-fuel_saving_B,15.3,% of fuel use,B
-downtime_conventional,40000000,UZS/year,B
-downtime_digital,10000000,UZS/year,B
-payback_months,1.5,months,B
-horizon_months,12,months,B
-fuel_saving_C,28.1,% MAN TGS 33.480 against KAMAZ-65201,C
-fuel_flat,28.5,L/100 km,C
-fuel_mountain,38.2,L/100 km,C
-K0,0.428,share of nominal interval,C
-tco_man,0.491,USD/km,C
-tco_shacman,0.520,USD/km,C
-tco_kamaz,0.598,USD/km,C
+key,value,unit,case,source
+fuel_saving_A,6.43,% of travel fuel cost,A,Khakimov and Odilov 2025
+U_static,4.1,% (k=2),A,Khakimov and Odilov 2025
+U_dynamic,8.1,% (k=2),A,Khakimov and Odilov 2025
+fuel_before_B,36.0,L/100 km,B,doi 10.56143/2181-2438-2026-2-88-91
+fuel_after_B,30.5,L/100 km,B,doi 10.56143/2181-2438-2026-2-88-91
+fuel_saving_B,15.3,% of fuel use,B,doi 10.56143/2181-2438-2026-2-88-91
+downtime_conventional,40000000,UZS/year,B,doi 10.56143/2181-2438-2026-2-88-91
+downtime_digital,10000000,UZS/year,B,doi 10.56143/2181-2438-2026-2-88-91
+downtime_days_conventional,3,days/month,B,doi 10.56143/2181-2438-2026-2-88-91
+downtime_days_digital,1,days/month,B,doi 10.56143/2181-2438-2026-2-88-91
+payback_months,1.5,months,B,doi 10.56143/2181-2438-2026-2-88-91
+horizon_months,12,months,-,assumed evaluation period
+fuel_ref,20.0,% fuel saving,-,upper end of the 5-20 % range of the NCST eco-driving project for heavy trucks
+fuel_ref_low,15.0,% fuel saving,-,upper end of the 5-15 % range of eco-driving programmes (Boriboonsomsin 2015)
+fuel_ref_high,27.0,% fuel saving,-,largest single-driver saving with in-vehicle feedback (Rep. CA16-2822)
+U_high,12.0,% (k=2),-,assumed upper limit for the transfer to another measuring chain
+K0,0.428,share of nominal interval,C,doi 10.56143/2181-2438-2026-3-132-138

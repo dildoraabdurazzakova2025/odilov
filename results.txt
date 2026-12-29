@@ -1,28 +1,44 @@
-rule-based scores {'F': 0.544, 'M': 0.75, 'T': 0.746, 'D': 0.919, 'R': 0.875}
-assigned   contributions [0.255 0.172 0.133 0.138 0.12 ] IEI 0.818 | geometric 0.816 | equal weights 0.818
-rule-based contributions [0.163 0.165 0.134 0.138 0.131] IEI 0.732 | geometric 0.718 | equal weights 0.767
+Case C: T of the three trucks [0.746 0.724 0.685]  net cost [245250. 260050. 298800.]  TCO [0.4905 0.5201 0.5976]  rel. to MAN [0.    0.06  0.218]  MAN against KAMAZ 28.1 %
+rule-based scores {'F': 0.765, 'M': 0.75, 'T': 0.7461, 'D': 0.919, 'R': 0.875}
+assigned   contributions [0.255  0.1716 0.1332 0.138  0.12  ] IEI 0.8178 | geometric 0.816
+rule-based contributions [0.2295 0.165  0.1343 0.1378 0.1312] IEI 0.7979 | geometric 0.795
+
+fuel reference
+ s_ref 9.3 %  F 1.000  IEI 0.868
+ s_ref 15.0 %  F 1.000  IEI 0.868
+ s_ref 20.0 %  F 0.765  IEI 0.798
+ s_ref 27.0 %  F 0.567  IEI 0.738
+ s_ref 28.1 %  F 0.544  IEI 0.732
 
 one weight +-25 %, others rescaled
-F assigned 0.814-0.821  rule-based 0.712-0.752
-M assigned 0.815-0.820  rule-based 0.730-0.733
-T assigned 0.814-0.822  rule-based 0.731-0.733
-D assigned 0.813-0.822  rule-based 0.723-0.740
-R assigned 0.817-0.819  rule-based 0.725-0.738
-weights Dirichlet(50w) sd of weights [0.064 0.058 0.054 0.05  0.05 ] assigned (0.805, 0.818, 0.831) rule-based (0.7, 0.732, 0.763)
-weights uniform on simplex sd of weights [0.164 0.164 0.162 0.163 0.163] assigned (0.779, 0.816, 0.863) rule-based (0.671, 0.77, 0.848)
+F assigned 0.814-0.821  rule-based 0.794-0.801
+M assigned 0.815-0.820  rule-based 0.795-0.801
+T assigned 0.814-0.822  rule-based 0.795-0.801
+D assigned 0.813-0.822  rule-based 0.793-0.803
+R assigned 0.817-0.819  rule-based 0.794-0.801
+weights Dirichlet(50w) sd of weights [0.064 0.058 0.054 0.05  0.05 ] assigned (0.805, 0.818, 0.831) rule-based (0.783, 0.797, 0.814)
+weights uniform on simplex sd of weights [0.164 0.164 0.162 0.163 0.163] assigned (0.779, 0.816, 0.863) rule-based (0.767, 0.809, 0.863)
 
-anchors, one at a time (rule-based)
-F reference saving 20 / 35 % [0.798, 0.7]
-R horizon 6 / 24 months [0.713, 0.741]
-D static uncertainty 4.1 % [0.738]
-F Case A saving 6.43 % [0.637]
-all anchors + weights: 5/50/95 % (0.685, 0.744, 0.799) share above 0.818: 0.006
- rank corr with F score 0.8  weight -0.43
- rank corr with M score fixed  weight 0.01
- rank corr with T score 0.0  weight 0.0
- rank corr with D score 0.05  weight 0.31
- rank corr with R score 0.19  weight 0.22
+one input at a time (rule-based)
+H 6 / 24 months [0.779, 0.807]
+U 4.1 / 12 % [0.804, 0.792]
+T 0.685 / 0.807 [0.787, 0.809]
+M from downtime days [0.78]
+index of the scores from Case B only (F, M, R, weights rescaled): 0.785
 
-consistency checks: fuel +34.0 %, interval -57.2 %, uncertainty ratio 1.98, downtime -75 %
-TCO relative to MAN [0.    0.059 0.218]
-A and B multiplicative 20.7 %
+Monte Carlo, 5/50/95 % and width of the 90 % interval
+ transferred scores T and D only          (0.786, 0.798, 0.81) width 0.023
+ fuel reference and period only           (0.742, 0.789, 0.864) width 0.122
+ all anchors and scores, fixed weights    (0.74, 0.789, 0.865) width 0.125
+ weights Dirichlet(50w) only              (0.783, 0.797, 0.814) width 0.031
+ weights Dirichlet(10w) only              (0.769, 0.796, 0.834) width 0.065
+ weights uniform on simplex only          (0.767, 0.809, 0.863) width 0.095
+ all, with Dirichlet(50w) weights         (0.732, 0.791, 0.867) width 0.135
+ rank corr with F score 0.91  weight -0.12
+ rank corr with M score fixed  weight -0.07
+ rank corr with T score 0.15  weight -0.06
+ rank corr with D score 0.08  weight 0.18
+ rank corr with R score 0.16  weight 0.13
+ share above the assigned value: 0.297  share with F = 1: 0.025
+
+consistency: fuel MAN +34.0 %, interval -57.2 %, uncertainty +97.6 %, downtime cost -75 %, B saving 15.3 %

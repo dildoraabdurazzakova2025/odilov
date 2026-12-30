@@ -1,7 +1,7 @@
 key,value,unit,case,source
-fuel_saving_A,6.43,% of travel fuel cost,A,Khakimov and Odilov 2025
-U_static,4.1,% (k=2),A,Khakimov and Odilov 2025
-U_dynamic,8.1,% (k=2),A,Khakimov and Odilov 2025
+fuel_saving_A,6.43,% of travel fuel cost,A,Khakimov and Odilov (not yet published)
+U_static,4.1,% (k=2),A,Khakimov and Odilov (not yet published)
+U_dynamic,8.1,% (k=2),A,Khakimov and Odilov (not yet published)
 fuel_before_B,36.0,L/100 km,B,doi 10.56143/2181-2438-2026-2-88-91
 fuel_after_B,30.5,L/100 km,B,doi 10.56143/2181-2438-2026-2-88-91
 fuel_saving_B,15.3,% of fuel use,B,doi 10.56143/2181-2438-2026-2-88-91
